@@ -1,0 +1,5 @@
+2025-10-01 15:05:08,597 | INFO | etl | Reading CSV: data/raw/trips.csv
+2025-10-01 15:05:08,601 | INFO | etl | Loaded 5 rows, 4 columns
+2025-10-01 15:05:08,609 | INFO | etl | Cleaned rows: 5 -> 5 (dropped 0)
+2025-10-01 15:05:08,609 | INFO | etl | Writing Parquet: data/processes/trips.parquet
+2025-10-01 15:05:08,839 | INFO | etl | ETL completed successfully.

@@ -1,0 +1,6 @@
+event_date,user_id,trip_duration,city
+2025-01-01,1001,7, Milan
+2025-01-01,2002,9, Madrid
+2025-01-02,1001,3, Amsterdam
+2025-01-03,3003,12, Milan
+2025-01-05,2002,4, Madrid
